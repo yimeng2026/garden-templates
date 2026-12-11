@@ -17,3 +17,7 @@
 ---
 
 **跨线连接层**：[映射表](https://github.com/yimeng2026/garden-crosswalk) · [领域模板](https://github.com/yimeng2026/garden-templates) · [端到端演示](https://github.com/yimeng2026/garden-demo) · [总索引](https://github.com/yimeng2026/garden-index)
+
+---
+
+**花园运营层**：[状态登记](https://github.com/yimeng2026/garden-registry) · [证据链](https://github.com/yimeng2026/garden-evidence-chain) · [自我审计](https://github.com/yimeng2026/garden-self-audit) · [总索引](https://github.com/yimeng2026/garden-index)
