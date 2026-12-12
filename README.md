@@ -21,3 +21,5 @@
 ---
 
 **花园运营层**：[状态登记](https://github.com/yimeng2026/garden-registry) · [证据链](https://github.com/yimeng2026/garden-evidence-chain) · [自我审计](https://github.com/yimeng2026/garden-self-audit) · [总索引](https://github.com/yimeng2026/garden-index)
+
+| [garden-device-briefs](https://github.com/yimeng2026/garden-device-briefs) | 专利模板的真实应用例（P1–P6） |
